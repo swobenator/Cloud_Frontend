@@ -1,0 +1,192 @@
+.dashboard {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 0;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  font-size: clamp(2rem, 5vw, 2.7rem);
+  font-weight: 850;
+  margin: 0.5rem 0;
+  color: #1e293b;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #8490a0;
+}
+
+.dashboard-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-stat-card,
+.dashboard-panel {
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 18px;
+  padding: 1.4rem;
+  box-shadow: 0 10px 30px rgba(30, 50, 90, 0.04);
+}
+
+.dashboard-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.dashboard-stat-card span {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.dashboard-stat-card strong {
+  color: #2864c5;
+  font-size: 1.9rem;
+  font-weight: 850;
+}
+
+.dashboard-stat-card small {
+  color: #9aa4b2;
+  font-size: 0.8rem;
+}
+
+.dashboard-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-panel-heading {
+  margin-bottom: 1.4rem;
+}
+
+.dashboard-panel-heading h2 {
+  font-size: 1.2rem;
+  font-weight: 750;
+  margin: 0 0 0.35rem;
+  color: #263750;
+}
+
+.dashboard-panel-heading p {
+  color: #8994a4;
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.performance-chart {
+  min-height: 225px;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 0.65rem;
+  padding-top: 0.5rem;
+}
+
+.performance-chart-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.performance-chart-column strong {
+  font-size: 0.72rem;
+  color: #53647b;
+  white-space: nowrap;
+}
+
+.performance-chart-column small {
+  color: #8994a4;
+  font-size: 0.7rem;
+}
+
+.performance-chart-track {
+  height: 145px;
+  width: min(42px, 100%);
+  display: flex;
+  align-items: flex-end;
+  background: #f0f4fa;
+  border-radius: 8px 8px 3px 3px;
+  overflow: hidden;
+}
+
+.performance-chart-bar {
+  width: 100%;
+  background: #3974d2;
+  border-radius: 8px 8px 3px 3px;
+  min-height: 8px;
+}
+
+.dashboard-empty {
+  color: #8994a4;
+  font-size: 0.9rem;
+  padding: 1rem 0;
+}
+
+.dashboard-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  margin: 0;
+  min-width: 300px;
+  vertical-align: middle;
+}
+
+.dashboard-table th {
+  color: #8290a3;
+  font-size: 0.78rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.dashboard-table td {
+  color: #526176;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.dashboard-table td strong {
+  color: #2864c5;
+}
+
+.leaderboard-panel {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 760px) {
+  .dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard {
+    padding: 1.5rem 0;
+  }
+}

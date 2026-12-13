@@ -1,0 +1,234 @@
+.reaction-game {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 2.5rem 0;
+  color: #1e293b;
+}
+
+.reaction-game-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.reaction-game-header h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 800;
+  margin: 0.6rem 0;
+}
+
+.reaction-game-header p {
+  color: #7b8798;
+  margin: 0;
+}
+
+.reaction-game-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.reaction-game-panel {
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 22px;
+  padding: 1.6rem;
+  box-shadow: 0 12px 35px rgba(30, 50, 90, 0.05);
+}
+
+.game-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.game-panel-heading h2,
+.performance-panel h2 {
+  font-size: 1.25rem;
+  font-weight: 750;
+  margin-bottom: 0.35rem;
+}
+
+.game-panel-heading p,
+.performance-panel > p {
+  color: #8490a0;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.round-indicator {
+  background: #eff6ff;
+  color: #3470d0;
+  border-radius: 30px;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.reaction-arena {
+  width: 100%;
+  min-height: 310px;
+  border: none;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.reaction-arena.ready,
+.reaction-arena.result {
+  background: #eaf1ff;
+  color: #285db5;
+}
+
+.reaction-arena.waiting {
+  background: #fef3c7;
+  color: #92400e;
+  cursor: crosshair;
+}
+
+.reaction-arena.active {
+  background: #16a34a;
+  color: white;
+  cursor: crosshair;
+}
+
+.reaction-arena.falseStart {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.reaction-arena.saving {
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: wait;
+}
+
+.arena-title {
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-weight: 850;
+  letter-spacing: 0.04em;
+}
+
+.arena-description {
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.reaction-result {
+  margin-top: 1.4rem;
+  padding: 1.2rem;
+  border-radius: 15px;
+  background: #f1f6ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.reaction-result span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.reaction-result strong {
+  font-size: 2.2rem;
+  color: #2864c5;
+  font-weight: 850;
+}
+
+.reaction-result small {
+  color: #64748b;
+}
+
+.performance-best {
+  display: flex;
+  flex-direction: column;
+  background: #edf4ff;
+  border-radius: 15px;
+  padding: 1.3rem;
+  margin: 1.4rem 0;
+}
+
+.performance-best span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.performance-best strong {
+  color: #2864c5;
+  font-weight: 850;
+  font-size: 2rem;
+  margin-top: 0.3rem;
+}
+
+.performance-history h3 {
+  font-size: 1rem;
+  font-weight: 750;
+  margin-bottom: 1rem;
+}
+
+.performance-history ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.performance-history li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.performance-history li:last-child {
+  border-bottom: none;
+}
+
+.performance-history li div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.performance-history li strong {
+  color: #263750;
+  font-size: 1rem;
+}
+
+.performance-history li small {
+  color: #8994a4;
+  font-size: 0.78rem;
+}
+
+.empty-history {
+  color: #8490a0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.stats-error {
+  color: #b91c1c;
+  font-size: 0.85rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 760px) {
+  .reaction-game {
+    padding: 1.5rem 0;
+  }
+
+  .reaction-game-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reaction-arena {
+    min-height: 250px;
+  }
+}
